@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Cafeteria el rincón- Un Café Artesanal">
+    <title>Cafeteria el rincón</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav class="nabvar">
+        <div class="nav-logo">
+            <span> </span>
+            <a href="#INICIO">El rincón</a>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#INICIO">Inicio</a></li>
+            <li><a href="#MENÚ">Menú</a></li>
+            <li><a href="#NOSOTROS">Nosotros</a></li>
+            <li><a href="#CONTACTO">Contacto</a></li>
+        </ul>
+    </nav>
+    <!--================ HERO =================-->
+    <section id="inicio" class="hero">
+        <div class="hero-contenido">
+            <h1 class="hero-titulo">El mejor cafe</h1>
+            <h2 class="hero-subtitulo">artesanal de la ciudad</h2>
+            <p>Granos seleccionados, tostados con amor cada mañana.
+                Ven y vive la experiencia.</p>
+            <a href="#menu" class="btn-cta">Ver Menu</a>    
+        </div>
+    </section>
+    <!--================= MENU ==================-->
+    <section id="menu" class="seccion menu">
+        <div class="contenedor">
+            <h2 class="seccion-titulo">Nuestro menu</h2>
+            <p class="seccion-subtitulo">Elaborado con ingredientes frescos y tecnicas artesanales</p>
+            <div class="tarjetas-grid">
+                <!-- TARJETA 1 -->
+                 <article class="tarjeta">
+                    <img src="img/espresso.jpg"
+                    alt="Taza de espresso humeante sobre mesa de madera"
+                    width="400" height="300"
+                    loading="lazy">
+                    <div class="tarjeta-info">
+                        <h3>Espresso Clasico</h3>
+                        <P>Concentrado, intenso y perfectamente equilibrado.</P>
+                        <span class="precio">$3.500</span>
+                    </div>
+                 </article>
+                  <!-- TARJETA 2 -->
+                   <article class="tarjeta">
+                     <img src="img/capuchino.jpg"
+                    alt="Capuchino con arte lattle en forma"
+                    width="400" height="300"
+                    loading="lazy">
+                    <div class="tarjeta-info">
+                        <h3>Capuchino</h3>
+                        <P>Espresso con leche espumada y toque de canela.</P>
+                        <span class="precio">$5.200</span>
+                   </article>
+                   <!-- TARJETA 3 -->
+                   <article class="tarjeta">
+                     <img src="img/pastel.jpg"
+                    alt="Pastel de chocolate y vainilla con trozitos de chocolate fino"
+                    width="400" height="300"
+                    loading="lazy">
+                    <div class="tarjeta-info">
+                        <h3>Pastel del dia</h3>
+                        <P>Torta casera horneada cada mañana por nuestros pasteleros.</P>
+                        <span class="precio">$6.800</span>
+                   </article>
+            </div>
+        </div>
+    </section>
+    <!-- ==================== CONTACTO ==================== -->
+<section id="contacto" class="seccion contacto-seccion">
+    <div class="contenedor">
+        <h2 class="seccion-titulo">Reserva tu Mesa</h2>
+        <p class="seccion-subtitulo">
+            Completa el formulario y te confirmamos en 24 horas
+        </p>
+
+        <form class="formulario" action="#" method="post" novalidate>
+
+            <!-- FILA: Nombre y Apellido -->
+            <div class="form-fila">
+
+                <div class="form-grupo">
+                    <label for="nombre">Nombre *</label>
+                    <input type="text"
+                           id="nombre"
+                           name="nombre"
+                           placeholder="Ej: María"
+                           required>
+                </div>
+
+                <div class="form-grupo">
+                    <label for="apellido">Apellido *</label>
+                    <input type="text"
+                           id="apellido"
+                           name="apellido"
+                           placeholder="Ej: García"
+                           required>
+                </div>
+
+            </div>
+
+            <!-- Email -->
+            <div class="form-grupo">
+                <label for="email">Correo electrónico *</label>
+                <input type="email"
+                       id="email"
+                       name="email"
+                       placeholder="correo@ejemplo.com"
+                       required>
+            </div>
+
+            <!-- Teléfono -->
+            <div class="form-grupo">
+                <label for="telefono">Teléfono</label>
+                <input type="tel"
+                       id="telefono"
+                       name="telefono"
+                       placeholder="+57 000 000 0000">
+            </div>
+
+            <!-- Fecha de reserva -->
+            <div class="form-grupo">
+                <label for="fecha">Fecha de reserva *</label>
+                <input type="date"
+                       id="fecha"
+                       name="fecha"
+                       required>
+            </div>
+
+            <!-- Número de personas -->
+            <div class="form-grupo">
+                <label for="personas">Número de personas *</label>
+
+                <select id="personas" name="personas" required>
+                    <option value="">-- Seleccionar --</option>
+                    <option value="1">1 persona</option>
+                    <option value="2">2 personas</option>
+                    <option value="4">3 a 4 personas</option>
+                    <option value="6">5 a 6 personas</option>
+                    <option value="mas">Más de 6 (grupo)</option>
+                </select>
+            </div>
+
+            <!-- Mensaje -->
+            <div class="form-grupo">
+                <label for="mensaje">Mensaje adicional</label>
+
+                <textarea id="mensaje"
+                          name="mensaje"
+                          rows="4"
+                          placeholder="Alergias, celebraciones especiales, etc."></textarea>
+            </div>
+
+            <!-- Checkbox -->
+            <div class="form-grupo form-check">
+
+                <input type="checkbox"
+                       id="terminos"
+                       name="terminos"
+                       required>
+
+                <label for="terminos">
+                    Acepto los <a href="#">términos y condiciones</a>
+                </label>
+
+            </div>
+
+            <!-- Botón enviar -->
+            <button type="submit"
+                    class="btn-cta"
+                    id="btn-enviar">
+
+                Confirmar Reserva
+
+            </button>
+
+        </form>
+    </div>
+</section>
+<!-- ==================== NOSOTROS ==================== -->
+<section id="nosotros" class="seccion nosotros-seccion">
+
+    <div class="contenedor nosotros-grid">
+
+        <div class="nosotros-imagen">
+            <img src="img/barista.jpg"
+                 alt="Barista preparando café de especialidad"
+                 width="500"
+                 height="400">
+        </div>
+
+        <div class="nosotros-texto">
+
+            <h2>Nuestra Historia</h2>
+
+            <p>
+                Desde 2015, El Rincón es el lugar de encuentro de los
+                apasionados del café en el corazón de la ciudad.
+            </p>
+
+            <p>
+                Trabajamos directamente con caficultores colombianos,
+                garantizando comercio justo y la mejor calidad en cada taza.
+            </p>
+
+            <ul class="nosotros-datos">
+
+                <li>
+                    <span class="dato-numero">10+</span>
+                    años de experiencia
+                </li>
+
+                <li>
+                    <span class="dato-numero">30+</span>
+                    variedades de café
+                </li>
+
+                <li>
+                    <span class="dato-numero">500+</span>
+                    clientes felices al día
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ==================== FOOTER ==================== -->
+<footer class="footer">
+
+    <div class="contenedor footer-grid">
+
+        <!-- COLUMNA 1: Marca -->
+        <div class="footer-col">
+
+            <h3 class="footer-logo">☕ El Rincón</h3>
+
+            <p>Café artesanal con alma colombiana.</p>
+            <p>Tu lugar favorito desde 2015.</p>
+
+        </div>
+
+        <!-- COLUMNA 2: Navegación -->
+        <div class="footer-col">
+
+            <h4>Navegación</h4>
+
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#menu">Menú</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#contacto">Reservas</a></li>
+            </ul>
+
+        </div>
+
+        <!-- COLUMNA 3: Contacto -->
+        <div class="footer-col">
+
+            <h4>Contáctanos</h4>
+
+            <address>
+                <p>📍 Calle 50 # 22-10, Bogotá</p>
+
+                <p>
+                    📞
+                    <a href="tel:+573001234567">
+                        +57 300 123 4567
+                    </a>
+                </p>
+
+                <p>
+                    ✉️
+                    <a href="mailto:hola@elrincon.co">
+                        hola@elrincon.co
+                    </a>
+                </p>
+            </address>
+
+        </div>
+
+        <!-- COLUMNA 4: Redes -->
+        <div class="footer-col">
+
+            <h4>Síguenos</h4>
+
+            <div class="redes-sociales">
+
+                <a href="#" aria-label="Instagram">
+                    📸 Instagram
+                </a>
+
+                <a href="#" aria-label="Facebook">
+                    👍 Facebook
+                </a>
+
+                <a href="#" aria-label="WhatsApp">
+                    💬 WhatsApp
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>
+            &copy; 2025 Cafetería El Rincón.
+            Todos los derechos reservados.
+        </p>
+    </div>
+
+</footer>
+</body>
+</html>
